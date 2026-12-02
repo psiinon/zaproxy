@@ -1,0 +1,7 @@
+# The add-ons whose integration tests are run by the run-addon-integration-tests.yml workflow, one per line.
+# Each must have a test add-on in zap-extensions with the plans in:
+#   addOns/<id>/<id>Test/src/main/zapHomeFiles/integration-tests/<id>/plans
+authhelper
+client
+llm
+zest
